@@ -1,428 +1,192 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Online Shopping Site For Mobile ,Electronics ,Furniture, Grocery....... </title>
-    <link rel="stylesheet" href="css/bootstrap.css">
-    <!-- <link rel="stylesheet" href="css/style.css"> -->
-    <link rel="stylesheet" href="css/signup.css">
     <link rel="icon" href="images/icon.png">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
-
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Flipkart - Flipkart Plus Membership</title>
 </head>
+<body class="bg-flipkart-light">
 
-<body>
-    <div class="container-fluid" style="background-color:rgb(200, 212, 223);">
-        <div class="row">
-            <div class="col-md-12">
-                <div class="row" style="background-color: blue;">
-                    <div class="col-sm-8 mx-auto text-center">
-                        <div class="row pt-3">
-                            <div class="col-md-1">
-                                <a href="#" class="text-decoration-none">
-                                    <img src="images/flipkart-plus_8d85f4.png" class="img-fluid" alt="">
-                                    <span class="text-white" style="font-size: 13px;">
-                                        Explore </span>
-                                    <span class="text-danger" style="font-size: 13px;"
-                                        style="color: rgb(247, 183, 7);">Plus</span>
-                                </a>
-                            </div>
-                            <div class="col-sm-5 col-md-5">
-                                <div class="input-group flex-nowrap">
-
-                                    <input type="text" class="form-control border-0"
-                                        placeholder="Search for Products, Brands and More" aria-label="Username"
-                                        style="background-color: white;" aria-describedby="addon-wrapping">
-                                    <span class="input-group-text border-0" id="addon-wrapping"
-                                        style="background-color: white;">
-                                        <i class="fa-solid fa-magnifying-glass" style="color: black;"></i>
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="col-md-1">
-                                <a class="btn btn-light px-3 p-0 mt-2 " href="login.html" role="button">Login</a>
-                            </div>
-                            <div class="col-md-2 pt-2">
-                                <a href="#" class="text-decoration-none text-white fw-bold"
-                                    style="font-size: 17px;">Become a Seller</a>
-                            </div>
-                            <div class="col-md-1 pt-2">
-                                <div class="dropdown">
-                                    <a class="dropdown-toggle text-decoration-none text-white fw-bold" href="#"
-                                        role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                        More
-                                    </a>
-
-                                    <ul class="dropdown-menu">
-                                        <li><a class="dropdown-item" href="#">
-                                                <i class="fa-solid fa-bell fa-sm pe-2" style="color: blue;"></i>
-                                                <span>Notification Preferences</span>
-                                            </a>
-                                        </li>
-                                        <hr class="p-0 m-0 my-1">
-                                        <li><a class="dropdown-item" href="#"><i
-                                                    class="fa-solid fa-circle-question fa-sm pe-2"
-                                                    style="color: blue;"></i>Another action</a>
-                                        </li>
-                                        <hr class="p-0 m-0 my-1">
-                                        <li><a class="dropdown-item" href="#">
-                                                <i class="fa-solid fa-money-bill-trend-up fa-sm pe-2"
-                                                    style="color: blue;"></i>Something else here</a>
-                                        </li>
-                                        <hr class="p-0 m-0 my-1">
-
-                                        <li><a class="dropdown-item" href="#"><i class="fa-solid fa-download fa-sm pe-2"
-                                                    style="color: blue;"></i>Something else here</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <div class="col-md-1 pt-2">
-                                <a href="#" class="text-decoration-none text-white">
-                                    <i class="fa-solid fa-cart-shopping fa-lg" style="color: #ffffff;"> </i>
-                                    <span class="fw-bold">Cart</span>
-                                </a>
-                            </div>
-
-                        </div>
+    <nav class="navbar-blue py-2 px-3">
+        <div class="container-fluid">
+            <div class="row align-items-center g-2">
+                <div class="col-6 col-md-2">
+                    <a href="home.html">
+                        <img src="images/fkheaderlogo_exploreplus-44005d.svg" class="img-fluid" alt="Flipkart">
+                        <span class="text-white text-xs ms-1 d-none d-md-inline">Explore <span class="text-warning">Plus</span> <img src="images/flipkart-plus_8d85f4.png" alt="" class="ms-1" width="10"></span>
+                    </a>
+                </div>
+                <div class="col-12 col-md-5 order-3 order-md-0">
+                    <div class="input-group search-bar">
+                        <span class="input-group-text"><i class="fa-solid fa-magnifying-glass text-dark"></i></span>
+                        <input type="text" class="form-control" placeholder="Search for Products, Brands and More">
                     </div>
                 </div>
-                <div class="row py-2 border-bottom border-2" style="background-color: white;">
-                    <div class="col-sm-8 mx-auto">
-                        <div class="row">
-                            <div class="col-lg-1 col-md-2 col-sm-3">
-                                <div class="dropdown">
-                                    <a class="dropdown-toggle text-decoration-none text-dark fw-bold" href="#"
-                                        role="button" data-bs-toggle="dropdown" aria-expanded="false"
-                                        style="font-size: 14px;">
-                                        Electronics
-                                    </a>
-
-                                    <ul class="dropdown-menu">
-                                        <li><a class="dropdown-item" href="#">Action</a></li>
-                                        <li><a class="dropdown-item" href="#">Another action</a></li>
-                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <div class="col-lg-2 col-md-3 col-sm-4">
-                                <div class="dropdown">
-                                    <a class="dropdown-toggle text-decoration-none text-dark fw-bold" href="#"
-                                        role="button" data-bs-toggle="dropdown" aria-expanded="false"
-                                        style="font-size: 14px;">
-                                        TVs & Appilances
-                                    </a>
-
-                                    <ul class="dropdown-menu">
-                                        <li><a class="dropdown-item" href="#">Action</a></li>
-                                        <li><a class="dropdown-item" href="#">Another action</a></li>
-                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <div class="col-lg-1 col-md-2 col-sm-4">
-                                <div class="dropdown">
-                                    <a class="dropdown-toggle text-decoration-none text-dark fw-bold" href="#"
-                                        role="button" data-bs-toggle="dropdown" aria-expanded="false"
-                                        style="font-size: 14px;">
-                                        Men
-                                    </a>
-
-                                    <ul class="dropdown-menu">
-                                        <li><a class="dropdown-item" href="#">Action</a></li>
-                                        <li><a class="dropdown-item" href="#">Another action</a></li>
-                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <div class="col-lg-1 col-md-2 col-sm-4">
-                                <div class="dropdown">
-                                    <a class="dropdown-toggle text-decoration-none text-dark fw-bold" href="#"
-                                        role="button" data-bs-toggle="dropdown" aria-expanded="false"
-                                        style="font-size: 14px;">
-                                        Women
-                                    </a>
-
-                                    <ul class="dropdown-menu">
-                                        <li><a class="dropdown-item" href="#">Action</a></li>
-                                        <li><a class="dropdown-item" href="#">Another action</a></li>
-                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <div class="col-lg-1 col-md-2 col-sm-4">
-                                <div class="dropdown">
-                                    <a class="dropdown-toggle text-decoration-none text-dark fw-bold" href="#"
-                                        role="button" data-bs-toggle="dropdown" aria-expanded="false"
-                                        style="font-size: 14px;">
-                                        baby & Kids
-                                    </a>
-
-                                    <ul class="dropdown-menu">
-                                        <li><a class="dropdown-item" href="#">Action</a></li>
-                                        <li><a class="dropdown-item" href="#">Another action</a></li>
-                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <div class="col-lg-2 col-md-3 col-sm-4">
-                                <div class="dropdown">
-                                    <a class="dropdown-toggle text-decoration-none text-dark fw-bold" href="#"
-                                        role="button" data-bs-toggle="dropdown" aria-expanded="false"
-                                        style="font-size: 14px;">
-                                        Home & Furniture
-                                    </a>
-
-                                    <ul class="dropdown-menu">
-                                        <li><a class="dropdown-item" href="#">Action</a></li>
-                                        <li><a class="dropdown-item" href="#">Another action</a></li>
-                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <div class="col-lg-2 col-md-3 col-sm-4">
-                                <div class="dropdown">
-                                    <a class="dropdown-toggle text-decoration-none text-dark fw-bold" href="#"
-                                        role="button" data-bs-toggle="dropdown" aria-expanded="false"
-                                        style="font-size: 14px;">
-                                        Sports,Books & More
-                                    </a>
-
-                                    <ul class="dropdown-menu">
-                                        <li><a class="dropdown-item" href="#">Action</a></li>
-                                        <li><a class="dropdown-item" href="#">Another action</a></li>
-                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <div class="col-lg-1 col-md-2 col-sm-4">
-                                <a class=" text-decoration-none text-dark fw-bold" href="#" style="font-size: 14px;">
-                                    Flights
-                                </a>
-                            </div>
-                            <div class="col-lg-1 col-md-2 col-sm-4">
-                                <a class=" text-decoration-none text-dark fw-bold" href="#" style="font-size: 14px;">
-                                    Offer Zone
-                                </a>
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
-                <div class="row p-4" style="background-color: white;">
-                    <p class="fw-bold">Get Flipkart Plus Membership Online and Enjoy Benefits for the Plus Life</p>
-                    <p class="fw-bold" style="opacity: 0.5;font-size: 15px;">To democratise access and broaden diversity in e-commerce, Flipkart never stops adding new
-                        features. With this goal in mind, the reward programme Flipkart Plus is designed to improve
-                        client relationships and provide them with additional benefits. Flipkart Plus membership is an
-                        earned loyalty programme created to satisfy a wide range of Flipkart customers. Hence, there is
-                        no Flipkart Plus membership price, however, you can use SuperCoins to access its advantages.
-                        Flipkart Plus membership benefits include getting quick delivery, as well as access to exclusive
-                        marketplace launch previews. Getting priority customer service, acquiring exclusive Flipkart Pay
-                        Later choices, and receiving selected rewards from ecosystem partners across travel, OTT,
-                        lifestyle, health and fitness, are among the additional advantages. This means that you can
-                        (Flipkart) explore plus and get engaged in the Plus campaign and get exclusive deals and
-                        benefits. So, if you want to become a member of Flipkart’s prime membership, all you have to do
-                        is shop more and earn SuperCoins without having to pay Flipkart membership prices.
-                    </p>
-                    <p class="fw-bold">
-                        All You Need to Know About Flipkart Plus Membership</p>
-                    <p class="fw-bold" style="opacity: 0.5;font-size: 15px;">Flipkart customers receive extra benefits in the form of SuperCoins. Every month, Flipkart issues
-                        billions of SuperCoins for its regular customers. You will receive a Plus membership invitation
-                        once you have earned 200 SuperCoins in a calendar year. You must activate the invitation within
-                        30 days of receiving it to have access to this Membership. You won't have to use SuperCoins in
-                        your account to activate this membership. Spending up to 100 rupees will get you two SuperCoins.
-                        You can earn up to 50 SuperCoins in a single order. Besides, SuperCoins can be used to profit
-                        from a variety of services and offerings. Flipkart has been working on bringing SuperCoins to
-                        the ecosystem since launching the concept in 2021. One move in this direction was the
-                        introduction of SuperCoin Pay and SuperCoin Exchange. For Indians, choosing to shop is an
-                        emotional decision, and rewarding it wholeheartedly creates a strong emotional connection with
-                        the business. This was a crucial realisation that prompted the development of this loyalty
-                        programme. The Flipkart Plus phenomenon is particularly pronounced in the heartland cities in
-                        Tier 2+ cities of India.
-                    </p>
-                    <p class="fw-bold">
-                        Flipkart Plus Membership Benefits
-                    </p>
-                    <p class="fw-bold" style="opacity: 0.5;font-size: 15px;">
-                        If you are a member of this loyalty program, you can earn up to four SuperCoins for every 100 rupees you spend. And, you can get early entry to sales to take advantage of low prices before everyone else. You can also get priority assistance whenever you need it and go ahead of the line. Additionally, you can benefit from a special offer that is exclusively offered to the members. You can get assured enrollment in the Flipkart Pay Later service. To get this membership, all you need to do is purchase your favourite or required item. By making purchases, you can earn Super Coins, which you can then use on Flipkart Plus to redeem great rewards, deals, recharges, and more.
- 
-                    </p>
-                </div>
-            </div>
-
-            <!-- footer  -->
-            <div class="row py-4 px-4" style="background-color: black;">
-                <div class="col-md-7 col-sm-12">
-                    <div class="row">
-                        <div class="col-sm-3">
-                            <p class="text-white" style="font-size: 13px;opacity: 0.6;">ABOUT</p>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Contact Us</a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">About Us</a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Careers</a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Flipkart
-                                Stories</a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Press</a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Corporate
-                                Information</a>
-                        </div>
-                        <div class="col-sm-3">
-                            <p class="text-white" style="font-size: 13px;opacity: 0.6;">GROUP COMPANIES</p>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Myntra</a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Cleartrip</a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Shopsy</a>
-                        </div>
-                        <div class="col-sm-3">
-                            <div class="col-sm-3">
-                                <p class="text-white" style="font-size: 13px;opacity: 0.6;">HELP</p>
-                                <a href="#" class="text-decoration-none text-white"
-                                    style="font-size: 13px;">Payments</a>
-                                <br>
-                                <a href="#" class="text-decoration-none text-white"
-                                    style="font-size: 13px;">Shipping</a>
-                                <br>
-                                <a href="#" class="text-decoration-none text-white"
-                                    style="font-size: 13px;">Cancellation &
-                                    Returns</a>
-                                <br>
-                                <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">FAQ</a>
-                            </div>
-                        </div>
-                        <div class="col-sm-3">
-                            <p class="text-white" style="font-size: 13px;opacity: 0.6;">CONSUMER POLICY</p>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Cancellation &
-                                Return</a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Terms of
-                                Use</a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Security</a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Privacy</a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Sitemap</a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Grievence
-                                Redressal
-                            </a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">EPR
-                                Compilance</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-5 col-sm-12 border-1 border-start ps-4">
-                    <div class="row">
-                        <div class="col-md-6 col-sm-6 col-12">
-                            <p class="text-white" style="font-size: 13px; opacity: 0.6;">Mail Us:</p>
-                            <p class="text-white" style="font-size: 13px;">
-                                Flipkart Internet Private Limited,<br>
-                                Buldings Alyssa,Begonia & <br>
-                                Clove Embassy Tech Village,<br>
-                                Outer Ring Road, Devarabeesanahalli Village,<br>
-                                Benguluru,560103,<br>
-                                Karnataka,India
-                            </p>
-                            <p class="text-white" style="font-size: 13px; opacity: 0.6;">
-                                Social:
-                            </p>
-                            <div class="row">
-                                <i class="fa-brands fa-facebook fa-lg" style="color: #ffffff;"></i>
-                                <i class="fa-brands fa-x-twitter fa-lg px-4" style="color: #ffffff;"></i>
-                                <i class="fa-brands fa-x-twitter fa-lg pe-4" style="color: #ffffff;"></i>
-                                <i class="fa-brands fa-instagram fa-lg" style="color: #ffffff;"></i>
-                            </div>
-                        </div>
-                        <div class="col-md-6 col-sm-6">
-                            <p class="text-white" style="font-size: 13px; opacity: 0.6;">Registered Office Address:</p>
-                            <p class="text-white" style="font-size: 13px;">
-                                Flipkart Internet Private Limited,<br>
-                                Buldings Alyssa,Begonia & <br>
-                                Clove Embassy Tech Village,<br>
-                                Outer Ring Road, Devarabeesanahalli Village,<br>
-                                Benguluru,560103,<br>
-                                Karnataka,India <br>
-                                CIN:U51109KA2012PTC066107 <br>
-                                Telephone: <a href="#" class="text-decoration-none">044-456146700</a> /
-                                <a href="#" class="text-decoration-none">044-67415800</a>
-                            </p>
-                            <p class="text-white" style="font-size: 13px; opacity: 0.6;">
-                                Social:
-                            </p>
-                            <div class="row">
-                                <i class="fa-brands fa-facebook fa-lg" style="color: #ffffff;"></i>
-                                <i class="fa-brands fa-x-twitter fa-lg px-4" style="color: #ffffff;"></i>
-                                <i class="fa-brands fa-x-twitter fa-lg pe-4" style="color: #ffffff;"></i>
-                                <i class="fa-brands fa-instagram fa-lg" style="color: #ffffff;"></i>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <hr class="text-white mt-5 p-0 m-0">
-                <div class="row pt-3">
-                    <div class="col-sm-12 mx-auto">
-                        <div class="row">
-                            <div class="col-md-7 col-sm-12 mx-auto">
-                                <div class="row">
-                                    <div class="col-sm-3">
-                                        <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/sell-image-9de8ef.svg"
-                                            alt="">
-                                        <a href="#" class="text-decoration-none">Become a Seller</a>
-                                    </div>
-                                    <div class="col-sm-3">
-                                        <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/advertise-image-866c0b.svg"
-                                            alt="">
-                                        <a href="#" class="text-decoration-none">Advertise</a>
-                                    </div>
-                                    <div class="col-sm-3">
-                                        <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/gift-cards-image-d7ff24.svg"
-                                            alt="">
-                                        <a href="#" class="text-decoration-none">Gift Cards</a>
-                                    </div>
-                                    <div class="col-sm-3">
-                                        <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/help-centre-image-c4ace8.svg"
-                                            alt="">
-                                        <a href="#" class="text-decoration-none">Help Center</a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-5 col-sm-12">
-                                <div class="row">
-                                    <div class="col-md-4 col-sm-12">
-
-                                        <span class="text-white">© 2007-2025 Flipkart.com</span>
-                                    </div>
-                                    <div class="col-md-8 col-sm-12 text-start">
-                                        <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/payment-method-c454fb.svg"
-                                            alt="">
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
+                <div class="col-6 col-md-5 order-2 order-md-0">
+                    <div class="d-flex align-items-center justify-content-end gap-2 gap-lg-3 flex-wrap">
+                        <a href="login.html" class="login-btn text-sm">Login</a>
+                        <a href="#" class="nav-link-white d-none d-md-inline text-sm">Become a Seller</a>
+                        <a href="#" class="nav-link-white text-sm"><i class="fa-solid fa-cart-shopping me-1"></i> Cart</a>
                     </div>
                 </div>
             </div>
-            <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
         </div>
+    </nav>
+    <div class="subpage-category-nav">
+        <div class="container-fluid px-lg-5">
+            <div class="d-flex flex-wrap gap-3 gap-lg-4 justify-content-center py-1">
+                <a href="#" class="text-sm">Electronics</a>
+                <a href="#" class="text-sm">TVs &amp; Appliances</a>
+                <a href="#" class="text-sm">Men</a>
+                <a href="#" class="text-sm">Women</a>
+                <a href="#" class="text-sm">Baby &amp; Kids</a>
+                <a href="#" class="text-sm">Home &amp; Furniture</a>
+                <a href="#" class="text-sm">Sports, Books &amp; More</a>
+                <a href="#" class="text-sm">Flights</a>
+                <a href="#" class="text-sm">Offer Zone</a>
+            </div>
+        </div>
+    </div>
 
-        <script src="js/bootstrap.bundle.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-element-bundle.min.js"></script>
+    <!-- MEMBERSHIP CONTENT -->
+    <div class="container-fluid px-lg-5 mt-3 mb-4">
+        <div class="row justify-content-center">
+            <div class="col-12 col-lg-10">
+                <div class="membership-content">
+                    <h5>Flipkart Plus</h5>
+                    <p>Flipkart Plus is a rewards-based loyalty program on Flipkart. It is designed to enhance the shopping experience for our most loyal customers. With Flipkart Plus, you earn SuperCoins on every purchase which can be redeemed for exciting rewards.</p>
 
-        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-        <script>
-            AOS.init();
-        </script>
+                    <h5>Benefits of Flipkart Plus</h5>
+                    <div class="row g-3 mb-4">
+                        <div class="col-12 col-md-6 col-lg-3">
+                            <div class="deal-card text-center p-3">
+                                <img src="images/rupee_coin_e80248.png" alt="SuperCoins" class="mb-2" width="60">
+                                <p class="card-text fw-bold">Earn SuperCoins</p>
+                                <p class="text-sm text-muted-custom">Earn 4 SuperCoins for every &#8377;100 spent</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-3">
+                            <div class="deal-card text-center p-3">
+                                <i class="fa-solid fa-truck-fast fa-2x text-flipkart-blue mb-2"></i>
+                                <p class="card-text fw-bold">Free Delivery</p>
+                                <p class="text-sm text-muted-custom">Free delivery on all orders</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-3">
+                            <div class="deal-card text-center p-3">
+                                <i class="fa-solid fa-bolt fa-2x text-flipkart-blue mb-2"></i>
+                                <p class="card-text fw-bold">Early Access</p>
+                                <p class="text-sm text-muted-custom">Get early access to sales &amp; deals</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-3">
+                            <div class="deal-card text-center p-3">
+                                <i class="fa-solid fa-gift fa-2x text-flipkart-blue mb-2"></i>
+                                <p class="card-text fw-bold">Redeem Rewards</p>
+                                <p class="text-sm text-muted-custom">Use SuperCoins for exciting rewards</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h5>How to become a Flipkart Plus member?</h5>
+                    <p>To become a Flipkart Plus member, you need to collect 200 SuperCoins in the span of 12 months. Once you have enough SuperCoins, your membership is automatically activated. Flipkart Plus members enjoy exclusive benefits including free and faster delivery, early access to sales, and more.</p>
+
+                    <h5>SuperCoins</h5>
+                    <p>SuperCoins are a virtual currency on Flipkart that you earn when you shop. For every &#8377;100 spent on Flipkart, you earn 2 SuperCoins (4 SuperCoins if you are a Flipkart Plus member). These SuperCoins can be used to avail rewards, discounts, and more.</p>
+
+                    <h5>Terms &amp; Conditions</h5>
+                    <p>Flipkart Plus membership is valid for a period of 12 months from the date of activation. The membership is non-transferable and cannot be exchanged for cash. Flipkart reserves the right to modify the terms and conditions of the program at any time without prior notice.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-7 col-12">
+                    <div class="row g-4">
+                        <div class="col-6 col-md-3">
+                            <p class="footer-title">ABOUT</p>
+                            <a href="#" class="footer-link">Contact Us</a>
+                            <a href="#" class="footer-link">About Us</a>
+                            <a href="#" class="footer-link">Careers</a>
+                            <a href="#" class="footer-link">Flipkart Stories</a>
+                            <a href="#" class="footer-link">Press</a>
+                            <a href="#" class="footer-link">Corporate Information</a>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <p class="footer-title">GROUP COMPANIES</p>
+                            <a href="#" class="footer-link">Myntra</a>
+                            <a href="#" class="footer-link">Cleartrip</a>
+                            <a href="#" class="footer-link">Shopsy</a>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <p class="footer-title">HELP</p>
+                            <a href="#" class="footer-link">Payments</a>
+                            <a href="#" class="footer-link">Shipping</a>
+                            <a href="#" class="footer-link">Cancellation &amp; Returns</a>
+                            <a href="#" class="footer-link">FAQ</a>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <p class="footer-title">CONSUMER POLICY</p>
+                            <a href="#" class="footer-link">Cancellation &amp; Return</a>
+                            <a href="#" class="footer-link">Terms of Use</a>
+                            <a href="#" class="footer-link">Security</a>
+                            <a href="#" class="footer-link">Privacy</a>
+                            <a href="#" class="footer-link">Sitemap</a>
+                            <a href="#" class="footer-link">Grievance Redressal</a>
+                            <a href="#" class="footer-link">EPR Compliance</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 col-12 border-start border-secondary border-opacity-25 ps-lg-4 mt-4 mt-lg-0">
+                    <div class="row g-4">
+                        <div class="col-sm-6">
+                            <p class="footer-title">Mail Us:</p>
+                            <p class="footer-text">Flipkart Internet Private Limited,<br>Buildings Alyssa, Begonia &amp;<br>Clove Embassy Tech Village,<br>Outer Ring Road, Devarabeesanahalli Village,<br>Bengaluru, 560103, Karnataka, India</p>
+                            <p class="footer-title mt-3">Social:</p>
+                            <div class="d-flex gap-3">
+                                <a href="#" class="footer-social-icon"><i class="fa-brands fa-facebook"></i></a>
+                                <a href="#" class="footer-social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+                                <a href="#" class="footer-social-icon"><i class="fa-brands fa-youtube"></i></a>
+                                <a href="#" class="footer-social-icon"><i class="fa-brands fa-instagram"></i></a>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <p class="footer-title">Registered Office Address:</p>
+                            <p class="footer-text">Flipkart Internet Private Limited,<br>Buildings Alyssa, Begonia &amp;<br>Clove Embassy Tech Village,<br>Outer Ring Road, Devarabeesanahalli Village,<br>Bengaluru, 560103, Karnataka, India<br>CIN: U51109KA2012PTC066107<br>Telephone: <a href="#" class="text-flipkart-blue">044-45614700</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="row align-items-center">
+                    <div class="col-lg-7 col-12">
+                        <div class="d-flex flex-wrap gap-3">
+                            <a href="#" class="footer-bottom-link"><img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/sell-image-9de8ef.svg" alt=""> Become a Seller</a>
+                            <a href="#" class="footer-bottom-link"><img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/advertise-image-866c0b.svg" alt=""> Advertise</a>
+                            <a href="#" class="footer-bottom-link"><img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/gift-cards-image-d7ff24.svg" alt=""> Gift Cards</a>
+                            <a href="#" class="footer-bottom-link"><img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/help-centre-image-c4ace8.svg" alt=""> Help Center</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-5 col-12 mt-3 mt-lg-0">
+                        <div class="d-flex flex-wrap align-items-center justify-content-lg-end gap-3">
+                            <span class="footer-text">&copy; 2007-2025 Flipkart.com</span>
+                            <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/payment-method-c454fb.svg" alt="Payment Methods">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
-
 </html>

@@ -1,10 +1,1 @@
-*{
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    
-}
-.hoverissue{
-    transition: 0.1s ease-in-out;
-}
-.hoverissue:hover{
-    background-color: aliceblue;
-}
+/* Styles consolidated into style.css */

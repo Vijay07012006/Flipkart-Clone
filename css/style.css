@@ -1,9 +1,226 @@
-*{
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    font-size: 16px;
-    font-weight: bolder;
+/* ========================================
+   Flipkart Clone - Main Stylesheet
+   All styles external. No inline/internal CSS.
+   ======================================== */
 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-.hover:hover{
-    background-color: blue;
+
+body {
+  font-family: 'Roboto', Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  background-color: #f1f2f4;
+  color: #212121;
+  line-height: 1.5;
 }
+
+a { text-decoration: none; color: inherit; transition: color 0.2s; }
+img { max-width: 100%; height: auto; }
+
+/* --- Utilities --- */
+.bg-flipkart-blue { background-color: #2874f0; }
+.bg-flipkart-dark { background-color: #172337; }
+.bg-flipkart-light { background-color: #f1f2f4; }
+.bg-white-custom { background-color: #fff; }
+.bg-search { background-color: #f0f5ff; }
+.bg-top-stories { background-color: #e9cdcd; }
+.bg-membership { background-color: rgb(200, 212, 223); }
+
+.text-flipkart-blue { color: #2874f0; }
+.text-flipkart-orange { color: #fb641b; }
+.text-green-deal { color: #388e3c; }
+.text-muted-custom { opacity: 0.6; }
+.text-muted-light { opacity: 0.8; }
+.text-xs { font-size: 11px; }
+.text-sm { font-size: 13px; }
+.text-base { font-size: 14px; }
+.text-md { font-size: 16px; }
+.text-lg { font-size: 18px; }
+.text-xl { font-size: 20px; }
+.text-2xl { font-size: 22px; }
+
+/* --- Navbar Home (white) --- */
+.navbar-home {
+  background-color: #fff;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  position: sticky; top: 0; z-index: 1000;
+}
+.navbar-home .search-bar,
+.navbar-home .search-bar .input-group-text,
+.navbar-home .search-bar input {
+  background-color: #f0f5ff; border: none;
+}
+.navbar-home .search-bar { border-radius: 4px; }
+.navbar-home .search-bar input:focus { box-shadow: none; background-color: #f0f5ff; }
+.navbar-home .nav-btn { border: none; font-weight: 600; font-size: 14px; white-space: nowrap; }
+.navbar-home .nav-btn:hover { color: #2874f0; }
+
+/* --- Navbar Blue (sub-pages) --- */
+.navbar-blue {
+  background-color: #2874f0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  position: sticky; top: 0; z-index: 1000;
+}
+.navbar-blue .search-bar,
+.navbar-blue .search-bar .input-group-text,
+.navbar-blue .search-bar input {
+  background-color: #fff; border: none;
+}
+.navbar-blue .search-bar { border-radius: 4px; }
+.navbar-blue .search-bar input:focus { box-shadow: none; }
+.navbar-blue .nav-link-white { color: #fff; font-weight: 600; font-size: 14px; transition: opacity 0.2s; }
+.navbar-blue .nav-link-white:hover { opacity: 0.8; }
+.navbar-blue .login-btn {
+  background-color: #fff; color: #2874f0; font-weight: 600;
+  border: none; padding: 6px 24px; border-radius: 3px;
+}
+.navbar-blue .login-btn:hover { background-color: #f5f5f5; }
+
+/* --- Category Bar (Home) --- */
+.category-bar { background-color: #fff; border-bottom: 2px solid #ececec; padding: 10px 0; }
+.category-bar .category-item { text-align: center; padding: 4px 8px; transition: transform 0.2s; }
+.category-bar .category-item:hover { transform: translateY(-2px); }
+.category-bar .category-item img { width: 56px; height: 56px; object-fit: contain; }
+.category-bar .category-item p,
+.category-bar .category-item .btn { font-size: 13px; font-weight: 600; margin-top: 4px; color: #212121; }
+
+/* --- Sub-page Category Nav --- */
+.subpage-category-nav { background-color: #fff; border-bottom: 2px solid #ececec; padding: 8px 0; }
+.subpage-category-nav a,
+.subpage-category-nav .dropdown-toggle { font-size: 14px; font-weight: 600; color: #212121; white-space: nowrap; }
+.subpage-category-nav a:hover,
+.subpage-category-nav .dropdown-toggle:hover { color: #2874f0; }
+
+/* --- Hero Slider --- */
+.hero-slider swiper-slide img { width: 100%; height: auto; object-fit: cover; }
+
+/* --- Product Section --- */
+.product-section {
+  background-color: #fff; border-radius: 4px; padding: 16px;
+  margin-bottom: 12px; box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+}
+.product-section .section-title { font-size: 22px; font-weight: 700; margin-bottom: 12px; }
+.product-card-item { text-align: center; padding: 8px; }
+.product-card-item img { height: 150px; width: auto; max-width: 100%; object-fit: contain; margin-bottom: 8px; }
+.product-card-item .product-name { font-size: 13px; opacity: 0.8; display: block; margin-bottom: 4px; }
+.product-card-item .product-price { font-size: 14px; font-weight: 600; color: #212121; }
+
+/* --- Banner Grid --- */
+.banner-grid img { width: 100%; height: 280px; object-fit: cover; border-radius: 4px; transition: transform 0.2s; }
+.banner-grid img:hover { transform: scale(1.02); }
+
+/* --- Deal Section --- */
+.deal-section { background-color: #fff; padding: 16px; border-radius: 4px; margin-bottom: 12px; }
+.deal-section .section-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.deal-section .section-header h5 { font-weight: 700; margin: 0; }
+.view-all-btn {
+  background-color: #2874f0; color: #fff; border: none; border-radius: 50%;
+  width: 28px; height: 28px; display: inline-flex; align-items: center; justify-content: center; font-size: 12px;
+}
+.deal-card { border: 1px solid #f0f0f0; border-radius: 4px; overflow: hidden; transition: box-shadow 0.2s; height: 100%; }
+.deal-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+.deal-card img { width: 100%; height: 200px; object-fit: contain; padding: 8px; }
+.deal-card .card-body { padding: 8px 12px; }
+.deal-card .card-text { font-size: 13px; }
+
+/* --- Side Banner --- */
+.side-banner { width: 100%; height: 100%; object-fit: cover; border-radius: 4px; }
+
+/* --- Top Stories --- */
+.top-stories { background-color: #e9cdcd; padding: 16px 24px; }
+.top-stories .search-links { opacity: 0.6; font-size: 13px; line-height: 2; }
+.top-stories .search-links a { font-size: 13px; color: #212121; }
+.top-stories .search-links a:hover { color: #2874f0; }
+
+/* --- Footer --- */
+.footer { background-color: #172337; color: #fff; padding: 32px 24px 16px; }
+.footer-title { font-size: 13px; opacity: 0.6; text-transform: uppercase; margin-bottom: 8px; font-weight: 600; letter-spacing: 0.5px; }
+.footer-link { font-size: 13px; color: #fff; display: block; margin-bottom: 6px; transition: opacity 0.2s; }
+.footer-link:hover { opacity: 0.8; color: #fff; }
+.footer-text { font-size: 13px; color: #fff; line-height: 1.8; }
+.footer-social-icon { color: #fff; font-size: 18px; margin-right: 16px; transition: opacity 0.2s; }
+.footer-social-icon:hover { opacity: 0.7; }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,0.12); padding-top: 16px; margin-top: 24px; }
+.footer-bottom-link { display: inline-flex; align-items: center; gap: 6px; color: #fff; font-size: 13px; margin-right: 24px; }
+.footer-bottom-link img { height: 18px; }
+.footer-bottom-link:hover { color: #2874f0; }
+
+/* --- Auth (Login / Signup) --- */
+.auth-container { min-height: 60vh; display: flex; align-items: center; justify-content: center; padding: 24px 0; }
+.auth-card { background-color: #fff; border-radius: 4px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); overflow: hidden; max-width: 750px; width: 100%; }
+.auth-left { background-color: #2874f0; padding: 32px 24px; display: flex; flex-direction: column; justify-content: space-between; min-height: 400px; }
+.auth-left h3 { color: #fff; font-weight: 700; font-size: 24px; }
+.auth-left p { color: #fff; opacity: 0.8; font-size: 16px; }
+.auth-left img { max-width: 80%; margin: 0 auto; }
+.auth-right { padding: 32px 24px; display: flex; flex-direction: column; justify-content: center; min-height: 400px; }
+.auth-right .form-control { border: none; border-bottom: 1px solid #c2c2c2; border-radius: 0; padding-left: 4px; }
+.auth-right .form-control:focus { box-shadow: none; border-bottom-color: #2874f0; }
+.terms-text { font-size: 12px; color: #878787; margin: 16px 0; }
+.terms-text a { color: #2874f0; }
+.btn-flipkart-orange { background-color: #fb641b; color: #fff; font-weight: 600; font-size: 16px; padding: 12px; border: none; border-radius: 3px; width: 100%; text-align: center; display: block; transition: background-color 0.2s; }
+.btn-flipkart-orange:hover { background-color: #e55b19; color: #fff; }
+.auth-toggle-link { text-align: center; margin-top: 24px; }
+.auth-toggle-link a { color: #2874f0; font-weight: 600; font-size: 14px; }
+.existing-user-btn { border: 1px solid #c2c2c2; color: #2874f0; font-weight: 600; padding: 10px; border-radius: 3px; text-align: center; display: block; width: 100%; margin-top: 16px; background-color: #fff; transition: background-color 0.2s; }
+.existing-user-btn:hover { background-color: #f5f5f5; color: #2874f0; }
+
+/* --- Customer Care --- */
+.help-intro h6 { font-weight: 700; font-size: 16px; }
+.help-intro p { font-size: 13px; color: #666; line-height: 1.8; }
+.help-sidebar { background-color: #fff; padding: 20px; border-radius: 4px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+.help-sidebar .sidebar-title { font-size: 12px; color: #878787; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 12px; }
+.help-sidebar a { display: block; color: #2874f0; font-size: 14px; margin-bottom: 8px; }
+.help-sidebar a:hover { text-decoration: underline; }
+.help-main { background-color: #fff; padding: 24px; border-radius: 4px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); margin-bottom: 12px; }
+.gst-banner { background-color: #e3f2fd; border-radius: 4px; padding: 12px 16px; display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
+.gst-banner img { width: 40px; height: 40px; }
+.login-prompt { text-align: center; padding: 40px 0; }
+.login-prompt img { width: 80px; margin-bottom: 16px; }
+.login-prompt p { font-size: 14px; color: #666; margin-bottom: 16px; }
+.btn-login-sm { background-color: #fb641b; color: #fff; border: none; padding: 8px 32px; border-radius: 3px; font-weight: 600; }
+.btn-login-sm:hover { background-color: #e55b19; color: #fff; }
+.issue-list .issue-item { padding: 12px 0; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #f0f0f0; transition: all 0.15s; cursor: pointer; }
+.issue-list .issue-item:hover { background-color: #f5f5f5; padding-left: 8px; }
+.issue-list .issue-item:last-child { border-bottom: none; }
+.issue-list .issue-item p { margin: 0; font-size: 14px; }
+.issue-sub { font-size: 13px; opacity: 0.6; margin-top: 2px; }
+.postal-note { font-size: 13px; opacity: 0.6; margin-top: 12px; }
+.postal-note a { color: #2874f0; font-weight: 600; }
+
+/* --- Membership --- */
+.membership-content { background-color: #fff; padding: 24px; border-radius: 4px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); margin: 16px 0; }
+.membership-content h5 { font-weight: 700; font-size: 16px; margin-bottom: 12px; }
+.membership-content p { font-size: 14px; color: #666; line-height: 1.8; margin-bottom: 16px; }
+
+/* --- Responsive --- */
+@media (max-width: 991.98px) {
+  .category-bar .category-item img { width: 44px; height: 44px; }
+  .deal-card img { height: 160px; }
+}
+@media (max-width: 767.98px) {
+  .auth-left { min-height: auto; padding: 24px; }
+  .auth-left img { display: none; }
+  .auth-right { min-height: auto; padding: 24px; }
+  .footer .border-start { border-left: none !important; border-top: 1px solid rgba(255,255,255,0.12); padding-top: 16px; margin-top: 16px; }
+  .product-card-item img { height: 100px; }
+  .deal-card img { height: 140px; }
+  .banner-grid img { height: 150px; margin-bottom: 8px; }
+  .help-sidebar { margin-bottom: 16px; }
+}
+@media (max-width: 575.98px) {
+  .product-card-item img { height: 80px; }
+  .banner-grid img { height: 120px; }
+  .deal-card img { height: 120px; }
+}
+
+/* --- Dropdown --- */
+.dropdown-menu { border: none; box-shadow: 0 4px 16px rgba(0,0,0,0.12); border-radius: 4px; }
+.dropdown-item:hover { background-color: #f5f5f5; }
+
+/* --- Category scroll mobile --- */
+.category-scroll { overflow-x: auto; scrollbar-width: thin; -webkit-overflow-scrolling: touch; }
+.category-scroll::-webkit-scrollbar { height: 4px; }
+.category-scroll::-webkit-scrollbar-thumb { background-color: #ccc; border-radius: 4px; }
