@@ -1,429 +1,173 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Online Shopping Site For Mobile ,Electronics ,Furniture, Grocery....... </title>
-    <link rel="stylesheet" href="css/bootstrap.css">
-    <!-- <link rel="stylesheet" href="css/style.css"> -->
-    <link rel="stylesheet" href="css/signup.css">
     <link rel="icon" href="images/icon.png">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
-
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Flipkart - Sign Up</title>
 </head>
+<body class="bg-flipkart-light">
 
-<body>
-    <div class="container-fluid" style="background-color:aliceblue;">
-        <div class="row">
-            <div class="col-md-12">
-                <div class="row" style="background-color: blue;">
-                    <div class="col-sm-8 mx-auto text-center">
-                        <div class="row pt-3">
-                            <div class="col-md-1">
-                                <a href="#" class="text-decoration-none">
-                                    <img src="images/flipkart-plus_8d85f4.png" class="img-fluid" alt="">
-                                    <span class="text-white" style="font-size: 13px;">
-                                        Explore </span>
-                                    <span class="text-danger" style="font-size: 13px;"
-                                        style="color: rgb(247, 183, 7);">Plus</span>
-                                </a>
-                            </div>
-                            <div class="col-sm-5 col-md-5">
-                                <div class="input-group flex-nowrap">
-
-                                    <input type="text" class="form-control border-0"
-                                        placeholder="Search for Products, Brands and More" aria-label="Username"
-                                        style="background-color: white;" aria-describedby="addon-wrapping">
-                                    <span class="input-group-text border-0" id="addon-wrapping"
-                                        style="background-color: white;">
-                                        <i class="fa-solid fa-magnifying-glass" style="color: black;"></i>
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="col-md-1">
-                                <a class="btn btn-light px-3 p-0 mt-2 " href="login.html" role="button">Login</a>
-                            </div>
-                            <div class="col-md-2 pt-2">
-                                <a href="#" class="text-decoration-none text-white fw-bold"
-                                    style="font-size: 17px;">Become a Seller</a>
-                            </div>
-                            <div class="col-md-1 pt-2">
-                                <div class="dropdown">
-                                    <a class="dropdown-toggle text-decoration-none text-white fw-bold" href="#"
-                                        role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                        More
-                                    </a>
-
-                                    <ul class="dropdown-menu">
-                                        <li><a class="dropdown-item" href="#">
-                                                <i class="fa-solid fa-bell fa-sm pe-2" style="color: blue;"></i>
-                                                <span>Notification Preferences</span>
-                                            </a>
-                                        </li>
-                                        <hr class="p-0 m-0 my-1">
-                                        <li><a class="dropdown-item" href="#"><i
-                                                    class="fa-solid fa-circle-question fa-sm pe-2"
-                                                    style="color: blue;"></i>Another action</a>
-                                        </li>
-                                        <hr class="p-0 m-0 my-1">
-                                        <li><a class="dropdown-item" href="#">
-                                                <i class="fa-solid fa-money-bill-trend-up fa-sm pe-2"
-                                                    style="color: blue;"></i>Something else here</a>
-                                        </li>
-                                        <hr class="p-0 m-0 my-1">
-
-                                        <li><a class="dropdown-item" href="#"><i class="fa-solid fa-download fa-sm pe-2"
-                                                    style="color: blue;"></i>Something else here</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <div class="col-md-1 pt-2">
-                                <a href="#" class="text-decoration-none text-white">
-                                    <i class="fa-solid fa-cart-shopping fa-lg" style="color: #ffffff;"> </i>
-                                    <span class="fw-bold">Cart</span>
-                                </a>
-                            </div>
-
-                        </div>
+    <nav class="navbar-blue py-2 px-3">
+        <div class="container-fluid">
+            <div class="row align-items-center g-2">
+                <div class="col-6 col-md-2">
+                    <a href="home.html">
+                        <img src="images/fkheaderlogo_exploreplus-44005d.svg" class="img-fluid" alt="Flipkart">
+                        <span class="text-white text-xs ms-1 d-none d-md-inline">Explore <span class="text-warning">Plus</span> <img src="images/flipkart-plus_8d85f4.png" alt="" class="ms-1" width="10"></span>
+                    </a>
+                </div>
+                <div class="col-12 col-md-5 order-3 order-md-0">
+                    <div class="input-group search-bar">
+                        <span class="input-group-text"><i class="fa-solid fa-magnifying-glass text-dark"></i></span>
+                        <input type="text" class="form-control" placeholder="Search for Products, Brands and More">
                     </div>
                 </div>
-                <div class="row py-2 border-bottom border-2" style="background-color: white;">
-                    <div class="col-sm-8 mx-auto">
-                        <div class="row">
-                            <div class="col-lg-1 col-md-2 col-sm-3">
-                                <div class="dropdown">
-                                    <a class="dropdown-toggle text-decoration-none text-dark fw-bold" href="#"
-                                        role="button" data-bs-toggle="dropdown" aria-expanded="false"
-                                        style="font-size: 14px;">
-                                        Electronics
-                                    </a>
-
-                                    <ul class="dropdown-menu">
-                                        <li><a class="dropdown-item" href="#">Action</a></li>
-                                        <li><a class="dropdown-item" href="#">Another action</a></li>
-                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <div class="col-lg-2 col-md-3 col-sm-4">
-                                <div class="dropdown">
-                                    <a class="dropdown-toggle text-decoration-none text-dark fw-bold" href="#"
-                                        role="button" data-bs-toggle="dropdown" aria-expanded="false"
-                                        style="font-size: 14px;">
-                                        TVs & Appilances
-                                    </a>
-
-                                    <ul class="dropdown-menu">
-                                        <li><a class="dropdown-item" href="#">Action</a></li>
-                                        <li><a class="dropdown-item" href="#">Another action</a></li>
-                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <div class="col-lg-1 col-md-2 col-sm-4">
-                                <div class="dropdown">
-                                    <a class="dropdown-toggle text-decoration-none text-dark fw-bold" href="#"
-                                        role="button" data-bs-toggle="dropdown" aria-expanded="false"
-                                        style="font-size: 14px;">
-                                        Men
-                                    </a>
-
-                                    <ul class="dropdown-menu">
-                                        <li><a class="dropdown-item" href="#">Action</a></li>
-                                        <li><a class="dropdown-item" href="#">Another action</a></li>
-                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <div class="col-lg-1 col-md-2 col-sm-4">
-                                <div class="dropdown">
-                                    <a class="dropdown-toggle text-decoration-none text-dark fw-bold" href="#"
-                                        role="button" data-bs-toggle="dropdown" aria-expanded="false"
-                                        style="font-size: 14px;">
-                                        Women
-                                    </a>
-
-                                    <ul class="dropdown-menu">
-                                        <li><a class="dropdown-item" href="#">Action</a></li>
-                                        <li><a class="dropdown-item" href="#">Another action</a></li>
-                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <div class="col-lg-1 col-md-2 col-sm-4">
-                                <div class="dropdown">
-                                    <a class="dropdown-toggle text-decoration-none text-dark fw-bold" href="#"
-                                        role="button" data-bs-toggle="dropdown" aria-expanded="false"
-                                        style="font-size: 14px;">
-                                        baby & Kids
-                                    </a>
-
-                                    <ul class="dropdown-menu">
-                                        <li><a class="dropdown-item" href="#">Action</a></li>
-                                        <li><a class="dropdown-item" href="#">Another action</a></li>
-                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <div class="col-lg-2 col-md-3 col-sm-4">
-                                <div class="dropdown">
-                                    <a class="dropdown-toggle text-decoration-none text-dark fw-bold" href="#"
-                                        role="button" data-bs-toggle="dropdown" aria-expanded="false"
-                                        style="font-size: 14px;">
-                                        Home & Furniture
-                                    </a>
-
-                                    <ul class="dropdown-menu">
-                                        <li><a class="dropdown-item" href="#">Action</a></li>
-                                        <li><a class="dropdown-item" href="#">Another action</a></li>
-                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <div class="col-lg-2 col-md-3 col-sm-4">
-                                <div class="dropdown">
-                                    <a class="dropdown-toggle text-decoration-none text-dark fw-bold" href="#"
-                                        role="button" data-bs-toggle="dropdown" aria-expanded="false"
-                                        style="font-size: 14px;">
-                                        Sports,Books & More
-                                    </a>
-
-                                    <ul class="dropdown-menu">
-                                        <li><a class="dropdown-item" href="#">Action</a></li>
-                                        <li><a class="dropdown-item" href="#">Another action</a></li>
-                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <div class="col-lg-1 col-md-2 col-sm-4">
-                                <a class=" text-decoration-none text-dark fw-bold" href="#" style="font-size: 14px;">
-                                    Flights
-                                </a>
-                            </div>
-                            <div class="col-lg-1 col-md-2 col-sm-4">
-                                <a class=" text-decoration-none text-dark fw-bold" href="#" style="font-size: 14px;">
-                                    Offer Zone
-                                </a>
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
-                <div class="row my-3">
-                    <div class="col-md-6 mx-auto">
-                        <div class="row">
-                            <div class="col-md-4 col-sm-12">
-                                <div class="row py-5 px-4" style="background-color: blue;">
-                                    <h3 class="text-white fw-bold">Looks like you're new here!</h3>
-                                    <p class="text-white fw-bold mb-5" style="opacity: 0.8;font-size: 18px;">Sign up
-                                        with your mobile number to get started</p>
-
-                                    <div class="row mt-5">
-                                        <div class="col-sm-11 mx-auto">
-                                            <img src="images/Looks like you're new here!.png" class="img-fluid" alt="">
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-8">
-                                <div class="row p-4 py-5" style="background-color: white; height: 430px;">
-
-                                    <div class="form-floating mb-3">
-                                        <input type="email" class="form-control border-0 border-bottom border-1 ps-3"
-                                            id="floatingInput" placeholder="name@example.com">
-                                        <label for="floatingInput">Email address</label>
-                                    </div>
-                                    <span>By continuing, you agree to Flipkart's <a href="#"
-                                            class="text-decoration-none">Terms of Use</a> and <a href="#"
-                                            class="text-decoration-none">Privacy Policy.</a></span>
-
-                                    <a class="text-decoration-none text-center rounded-3 text-white pt-3 fw-bold" href="#" 
-                                        style="background-color: orangered;font-size: 19px;">Continue</a>
-
-                                    <div class="row">
-                                        <a class="btn btn-white border mt-3 border-1 py-2 text-primary fw-bold" href="#"
-                                        role="button">Existing user?Log in</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
+                <div class="col-6 col-md-5 order-2 order-md-0">
+                    <div class="d-flex align-items-center justify-content-end gap-2 gap-lg-3 flex-wrap">
+                        <a href="login.html" class="login-btn text-sm">Login</a>
+                        <a href="#" class="nav-link-white d-none d-md-inline text-sm">Become a Seller</a>
+                        <a href="#" class="nav-link-white text-sm"><i class="fa-solid fa-cart-shopping me-1"></i> Cart</a>
                     </div>
                 </div>
             </div>
-
-            <!-- footer  -->
-            <div class="row py-4 px-4" style="background-color: black;">
-                <div class="col-md-7 col-sm-12">
-                    <div class="row">
-                        <div class="col-sm-3">
-                            <p class="text-white" style="font-size: 13px;opacity: 0.6;">ABOUT</p>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Contact Us</a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">About Us</a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Careers</a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Flipkart
-                                Stories</a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Press</a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Corporate
-                                Information</a>
-                        </div>
-                        <div class="col-sm-3">
-                            <p class="text-white" style="font-size: 13px;opacity: 0.6;">GROUP COMPANIES</p>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Myntra</a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Cleartrip</a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Shopsy</a>
-                        </div>
-                        <div class="col-sm-3">
-                            <div class="col-sm-3">
-                                <p class="text-white" style="font-size: 13px;opacity: 0.6;">HELP</p>
-                                <a href="#" class="text-decoration-none text-white"
-                                    style="font-size: 13px;">Payments</a>
-                                <br>
-                                <a href="#" class="text-decoration-none text-white"
-                                    style="font-size: 13px;">Shipping</a>
-                                <br>
-                                <a href="#" class="text-decoration-none text-white"
-                                    style="font-size: 13px;">Cancellation &
-                                    Returns</a>
-                                <br>
-                                <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">FAQ</a>
-                            </div>
-                        </div>
-                        <div class="col-sm-3">
-                            <p class="text-white" style="font-size: 13px;opacity: 0.6;">CONSUMER POLICY</p>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Cancellation &
-                                Return</a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Terms of
-                                Use</a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Security</a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Privacy</a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Sitemap</a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">Grievence
-                                Redressal
-                            </a>
-                            <br>
-                            <a href="#" class="text-decoration-none text-white" style="font-size: 13px;">EPR
-                                Compilance</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-5 col-sm-12 border-1 border-start ps-4">
-                    <div class="row">
-                        <div class="col-md-6 col-sm-6 col-12">
-                            <p class="text-white" style="font-size: 13px; opacity: 0.6;">Mail Us:</p>
-                            <p class="text-white" style="font-size: 13px;">
-                                Flipkart Internet Private Limited,<br>
-                                Buldings Alyssa,Begonia & <br>
-                                Clove Embassy Tech Village,<br>
-                                Outer Ring Road, Devarabeesanahalli Village,<br>
-                                Benguluru,560103,<br>
-                                Karnataka,India
-                            </p>
-                            <p class="text-white" style="font-size: 13px; opacity: 0.6;">
-                                Social:
-                            </p>
-                            <div class="row">
-                                <i class="fa-brands fa-facebook fa-lg" style="color: #ffffff;"></i>
-                                <i class="fa-brands fa-x-twitter fa-lg px-4" style="color: #ffffff;"></i>
-                                <i class="fa-brands fa-x-twitter fa-lg pe-4" style="color: #ffffff;"></i>
-                                <i class="fa-brands fa-instagram fa-lg" style="color: #ffffff;"></i>
-                            </div>
-                        </div>
-                        <div class="col-md-6 col-sm-6">
-                            <p class="text-white" style="font-size: 13px; opacity: 0.6;">Registered Office Address:</p>
-                            <p class="text-white" style="font-size: 13px;">
-                                Flipkart Internet Private Limited,<br>
-                                Buldings Alyssa,Begonia & <br>
-                                Clove Embassy Tech Village,<br>
-                                Outer Ring Road, Devarabeesanahalli Village,<br>
-                                Benguluru,560103,<br>
-                                Karnataka,India <br>
-                                CIN:U51109KA2012PTC066107 <br>
-                                Telephone: <a href="#" class="text-decoration-none">044-456146700</a> /
-                                <a href="#" class="text-decoration-none">044-67415800</a>
-                            </p>
-                            <p class="text-white" style="font-size: 13px; opacity: 0.6;">
-                                Social:
-                            </p>
-                            <div class="row">
-                                <i class="fa-brands fa-facebook fa-lg" style="color: #ffffff;"></i>
-                                <i class="fa-brands fa-x-twitter fa-lg px-4" style="color: #ffffff;"></i>
-                                <i class="fa-brands fa-x-twitter fa-lg pe-4" style="color: #ffffff;"></i>
-                                <i class="fa-brands fa-instagram fa-lg" style="color: #ffffff;"></i>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <hr class="text-white mt-5 p-0 m-0">
-                <div class="row pt-3">
-                    <div class="col-sm-12 mx-auto">
-                        <div class="row">
-                            <div class="col-md-7 col-sm-12 mx-auto">
-                                <div class="row">
-                                    <div class="col-sm-3">
-                                        <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/sell-image-9de8ef.svg"
-                                            alt="">
-                                        <a href="#" class="text-decoration-none">Become a Seller</a>
-                                    </div>
-                                    <div class="col-sm-3">
-                                        <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/advertise-image-866c0b.svg"
-                                            alt="">
-                                        <a href="#" class="text-decoration-none">Advertise</a>
-                                    </div>
-                                    <div class="col-sm-3">
-                                        <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/gift-cards-image-d7ff24.svg"
-                                            alt="">
-                                        <a href="#" class="text-decoration-none">Gift Cards</a>
-                                    </div>
-                                    <div class="col-sm-3">
-                                        <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/help-centre-image-c4ace8.svg"
-                                            alt="">
-                                        <a href="#" class="text-decoration-none">Help Center</a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-5 col-sm-12">
-                                <div class="row">
-                                    <div class="col-md-4 col-sm-12">
-
-                                        <span class="text-white">© 2007-2025 Flipkart.com</span>
-                                    </div>
-                                    <div class="col-md-8 col-sm-12 text-start">
-                                        <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/payment-method-c454fb.svg"
-                                            alt="">
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
         </div>
+    </nav>
+    <div class="subpage-category-nav">
+        <div class="container-fluid px-lg-5">
+            <div class="d-flex flex-wrap gap-3 gap-lg-4 justify-content-center py-1">
+                <a href="#" class="text-sm">Electronics</a>
+                <a href="#" class="text-sm">TVs &amp; Appliances</a>
+                <a href="#" class="text-sm">Men</a>
+                <a href="#" class="text-sm">Women</a>
+                <a href="#" class="text-sm">Baby &amp; Kids</a>
+                <a href="#" class="text-sm">Home &amp; Furniture</a>
+                <a href="#" class="text-sm">Sports, Books &amp; More</a>
+                <a href="#" class="text-sm">Flights</a>
+                <a href="#" class="text-sm">Offer Zone</a>
+            </div>
+        </div>
+    </div>
 
-        <script src="js/bootstrap.bundle.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-element-bundle.min.js"></script>
+    <!-- SIGNUP FORM -->
+    <div class="auth-container">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-10 col-lg-8">
+                    <div class="auth-card">
+                        <div class="row g-0">
+                            <div class="col-12 col-md-5">
+                                <div class="auth-left">
+                                    <div>
+                                        <h3>Looks like you&#39;re new here!</h3>
+                                        <p class="mt-2">Sign up with your mobile number to get started</p>
+                                    </div>
+                                    <img src="images/Looks like you're new here!.png" alt="Sign Up" class="d-none d-md-block mt-4">
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-7">
+                                <div class="auth-right">
+                                    <div class="form-floating mb-3">
+                                        <input type="text" class="form-control" id="signupMobile" placeholder="Mobile">
+                                        <label for="signupMobile" class="text-sm">Enter Mobile number</label>
+                                    </div>
+                                    <p class="terms-text">By continuing, you agree to Flipkart&#39;s <a href="#">Terms of Use</a> and <a href="#">Privacy Policy</a>.</p>
+                                    <a href="#" class="btn-flipkart-orange">Continue</a>
+                                    <a href="login.html" class="existing-user-btn">Existing User? Log in</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
-        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-        <script>
-            AOS.init();
-        </script>
+    <footer class="footer">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-7 col-12">
+                    <div class="row g-4">
+                        <div class="col-6 col-md-3">
+                            <p class="footer-title">ABOUT</p>
+                            <a href="#" class="footer-link">Contact Us</a>
+                            <a href="#" class="footer-link">About Us</a>
+                            <a href="#" class="footer-link">Careers</a>
+                            <a href="#" class="footer-link">Flipkart Stories</a>
+                            <a href="#" class="footer-link">Press</a>
+                            <a href="#" class="footer-link">Corporate Information</a>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <p class="footer-title">GROUP COMPANIES</p>
+                            <a href="#" class="footer-link">Myntra</a>
+                            <a href="#" class="footer-link">Cleartrip</a>
+                            <a href="#" class="footer-link">Shopsy</a>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <p class="footer-title">HELP</p>
+                            <a href="#" class="footer-link">Payments</a>
+                            <a href="#" class="footer-link">Shipping</a>
+                            <a href="#" class="footer-link">Cancellation &amp; Returns</a>
+                            <a href="#" class="footer-link">FAQ</a>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <p class="footer-title">CONSUMER POLICY</p>
+                            <a href="#" class="footer-link">Cancellation &amp; Return</a>
+                            <a href="#" class="footer-link">Terms of Use</a>
+                            <a href="#" class="footer-link">Security</a>
+                            <a href="#" class="footer-link">Privacy</a>
+                            <a href="#" class="footer-link">Sitemap</a>
+                            <a href="#" class="footer-link">Grievance Redressal</a>
+                            <a href="#" class="footer-link">EPR Compliance</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 col-12 border-start border-secondary border-opacity-25 ps-lg-4 mt-4 mt-lg-0">
+                    <div class="row g-4">
+                        <div class="col-sm-6">
+                            <p class="footer-title">Mail Us:</p>
+                            <p class="footer-text">Flipkart Internet Private Limited,<br>Buildings Alyssa, Begonia &amp;<br>Clove Embassy Tech Village,<br>Outer Ring Road, Devarabeesanahalli Village,<br>Bengaluru, 560103, Karnataka, India</p>
+                            <p class="footer-title mt-3">Social:</p>
+                            <div class="d-flex gap-3">
+                                <a href="#" class="footer-social-icon"><i class="fa-brands fa-facebook"></i></a>
+                                <a href="#" class="footer-social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+                                <a href="#" class="footer-social-icon"><i class="fa-brands fa-youtube"></i></a>
+                                <a href="#" class="footer-social-icon"><i class="fa-brands fa-instagram"></i></a>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <p class="footer-title">Registered Office Address:</p>
+                            <p class="footer-text">Flipkart Internet Private Limited,<br>Buildings Alyssa, Begonia &amp;<br>Clove Embassy Tech Village,<br>Outer Ring Road, Devarabeesanahalli Village,<br>Bengaluru, 560103, Karnataka, India<br>CIN: U51109KA2012PTC066107<br>Telephone: <a href="#" class="text-flipkart-blue">044-45614700</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="row align-items-center">
+                    <div class="col-lg-7 col-12">
+                        <div class="d-flex flex-wrap gap-3">
+                            <a href="#" class="footer-bottom-link"><img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/sell-image-9de8ef.svg" alt=""> Become a Seller</a>
+                            <a href="#" class="footer-bottom-link"><img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/advertise-image-866c0b.svg" alt=""> Advertise</a>
+                            <a href="#" class="footer-bottom-link"><img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/gift-cards-image-d7ff24.svg" alt=""> Gift Cards</a>
+                            <a href="#" class="footer-bottom-link"><img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/help-centre-image-c4ace8.svg" alt=""> Help Center</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-5 col-12 mt-3 mt-lg-0">
+                        <div class="d-flex flex-wrap align-items-center justify-content-lg-end gap-3">
+                            <span class="footer-text">&copy; 2007-2025 Flipkart.com</span>
+                            <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/payment-method-c454fb.svg" alt="Payment Methods">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
-
 </html>
